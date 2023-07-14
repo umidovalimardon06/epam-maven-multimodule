@@ -83,7 +83,6 @@ Format of customers.csv
 | Username | Password | Customer Id | Customer name | Account balance |
 |---|---|---|---|---|
 | Smith | SmithSecret | 2 | Josh Smith | 100 |
-|
 
 Expected result
 ---------------
