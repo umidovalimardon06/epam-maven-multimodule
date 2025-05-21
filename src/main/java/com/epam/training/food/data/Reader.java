@@ -11,12 +11,12 @@ public abstract class Reader {
     public abstract List read(String pathOfFile);
 
     protected List<String> readFromFile(String pathOfFile) {
-        List<String> lines = Collections.emptyList();
+        List<String> lines;
         var path = Paths.get(pathOfFile).normalize().toAbsolutePath();
         try {
             lines = Files.readAllLines(path);
         } catch (IOException e) {
-            e.printStackTrace();
+            throw new RuntimeException("IOException happened while reading file: " + pathOfFile, e);
         }
         if (lines.isEmpty()) {
             throw new IllegalArgumentException("The file is empty!");
